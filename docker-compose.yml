@@ -1,0 +1,7 @@
+services:
+  image-classifier:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./checkpoints:/app/checkpoints
+      - ./logs:/app/logs
